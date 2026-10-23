@@ -1,0 +1,72 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 50px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #fafafa;
+    color: #111;
+}
+
+h1 {
+    margin-bottom: 24px;
+}
+
+.input-container {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+input[type="text"] {
+    padding: 8px 12px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 220px;
+    outline: none;
+}
+
+input[type="text"]:focus {
+    border-color: #111;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #111;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #333;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    width: 300px;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+#taskList span {
+    flex: 1;
+    font-size: 15px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
